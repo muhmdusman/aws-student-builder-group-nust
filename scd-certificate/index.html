@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <script>
+    /* Relative asset paths need a trailing slash: /scd-certificate -> /scd-certificate/ */
+    if (/\/scd-certificate$/.test(location.pathname)) {
+      location.replace(location.pathname + '/' + location.search + location.hash);
+    }
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Generate Your Certificate · AWS Student Community Day Islamabad</title>
+  <meta name="description" content="Generate your certificate of participation for AWS Student Community Day Islamabad.">
+  <meta name="theme-color" content="#101435">
+  <meta property="og:title" content="AWS Student Community Day Islamabad · Certificate of Participation">
+  <meta property="og:description" content="Generate and download your certificate of participation in seconds.">
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+
+  <link rel="preload" href="assets/certificate-template.png" as="image">
+  <link rel="preload" href="fonts/roboto-mono-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="logo" href="../">
+        <img src="../images/logo.svg" alt="AWS Student Builder Group NUST" width="220" height="59">
+      </a>
+
+      <nav class="site-nav" aria-label="Main">
+        <ul id="mainmenu">
+          <li><a href="../#section-hero">Home</a></li>
+          <li><a href="../#section-about">About Us</a></li>
+          <li><a href="../#section-why-attend">Benefits</a></li>
+          <li><a href="../#section-schedule">Schedule</a></li>
+          <li><a href="../#section-faq">FAQ</a></li>
+          <li><a class="active" href="./" aria-current="page">Certificate</a></li>
+          <li><a href="../#section-contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="menu-btn" id="menuButton" aria-label="Open menu" aria-expanded="false" aria-controls="mainmenu">
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <div class="subtitle">AWS Student Community Day · Islamabad</div>
+      <h1>Generate Your Certificate</h1>
+      <p class="lede">Generate your certificate of participation for AWS Student Community Day Islamabad.</p>
+    </section>
+
+    <form class="panel name-form" id="certificateForm" novalidate>
+      <label class="field-label" for="nameInput">Full Name</label>
+      <div class="name-row">
+        <input type="text" id="nameInput" class="text-input" name="name"
+          placeholder="Enter your name as you want it displayed on your certificate"
+          maxlength="60" autocomplete="name" autocapitalize="words" spellcheck="false"
+          enterkeyhint="done" required aria-describedby="formMessage">
+        <button type="submit" class="btn-primary" id="generateButton">Generate My Certificate</button>
+      </div>
+      <p class="message" id="formMessage" role="status" aria-live="polite"></p>
+    </form>
+
+    <section class="result" id="result" aria-label="Certificate preview">
+      <div class="certificate-frame" id="certificateFrame">
+        <canvas id="certificateCanvas" width="2048" height="1582" role="img" aria-label="Certificate preview"></canvas>
+        <p class="frame-note" id="frameNote">Your certificate preview will appear here</p>
+      </div>
+
+      <div class="actions" id="actions" hidden>
+        <button type="button" class="btn-primary" id="downloadPngButton">Download PNG</button>
+        <button type="button" class="btn-primary" id="downloadPdfButton">Download PDF</button>
+        <button type="button" class="btn-secondary" id="editButton">Edit Name / Regenerate</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      © 2026 AWS Student Builder Group NUST · <a href="../">Back to main site</a>
+    </div>
+  </footer>
+</body>
+</html>

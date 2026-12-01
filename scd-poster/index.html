@@ -2,123 +2,14 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <script>
-    /* Relative asset paths need a trailing slash: /scd-poster -> /scd-poster/ */
-    if (/\/scd-poster$/.test(location.pathname)) {
-      location.replace(location.pathname + '/' + location.search + location.hash);
-    }
-  </script>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>I'm Attending · AWS Student Community Day Islamabad 2026</title>
-  <meta name="description" content="Create your personalized “I'm Attending” poster for AWS Student Community Day Islamabad 2026.">
-  <meta name="theme-color" content="#101435">
-  <meta property="og:title" content="I'm attending AWS Student Community Day Islamabad 2026">
-  <meta property="og:description" content="Create your personalized event poster in seconds.">
-  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
-
-  <link rel="preload" href="assets/poster-background.png" as="image">
-  <link rel="preload" href="assets/poster-overlay.png" as="image">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Roboto:wght@700&display=swap">
-
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+  <title>Moved · AWS Student Community Day Islamabad Certificate</title>
+  <meta name="robots" content="noindex">
+  <!-- The "I'm Attending" poster page was replaced by the certificate generator. -->
+  <meta http-equiv="refresh" content="0; url=../scd-certificate/">
+  <link rel="canonical" href="../scd-certificate/">
+  <script>location.replace('../scd-certificate/' + location.hash);</script>
 </head>
 <body>
-  <header class="site-header" id="siteHeader">
-    <div class="container header-inner">
-      <a class="logo" href="../">
-        <img src="../images/logo.svg" alt="AWS Student Builder Group NUST" width="220" height="59">
-      </a>
-
-      <nav class="site-nav" aria-label="Main">
-        <ul id="mainmenu">
-          <li><a href="../#section-hero">Home</a></li>
-          <li><a href="../#section-about">About Us</a></li>
-          <li><a href="../#section-why-attend">Benefits</a></li>
-          <li><a href="../#section-schedule">Schedule</a></li>
-          <li><a href="../#section-faq">FAQ</a></li>
-          <li><a class="active" href="./" aria-current="page">SCD Poster</a></li>
-          <li><a href="../#section-contact">Contact</a></li>
-        </ul>
-      </nav>
-
-      <button type="button" class="menu-btn" id="menuButton" aria-label="Open menu" aria-expanded="false" aria-controls="mainmenu">
-        <span></span>
-      </button>
-    </div>
-  </header>
-
-  <main class="container">
-    <section class="intro">
-      <div class="subtitle">AWS Student Community Day · Islamabad 2026</div>
-      <h1>You're attending.<br>Make it official.</h1>
-      <p class="lede">Create your personalized event poster and share that you're joining us at AWS Student Community Day Islamabad 2026.</p>
-      <p class="event-meta">
-        <span><span class="dot" aria-hidden="true"></span>Thursday, 26 November 2026</span>
-        <span><span class="dot" aria-hidden="true"></span>RIMMS Seminar Hall, NUST</span>
-      </p>
-    </section>
-
-    <section class="generator" aria-label="Poster generator">
-      <div class="preview">
-        <div class="poster-frame" id="posterFrame">
-          <canvas id="posterCanvas" width="1080" height="1350" role="img" aria-label="Preview of your personalized poster"></canvas>
-          <div class="photo-handle" id="photoHandle" tabindex="0" role="button" aria-label="Upload your photo"></div>
-        </div>
-      </div>
-
-      <form class="panel" id="posterForm" novalidate>
-        <div class="field">
-          <span class="field-label" id="photoLabel"><span class="step">1</span> Your photo</span>
-          <input type="file" id="photoInput" class="visually-hidden" accept="image/jpeg,image/png,image/webp" tabindex="-1" aria-labelledby="photoLabel">
-
-          <button type="button" class="upload" id="uploadButton">
-            <span class="upload-icon" aria-hidden="true">+</span>
-            <span class="upload-text">
-              <strong>Upload your photo</strong>
-              <small>JPG, PNG or WebP</small>
-            </span>
-          </button>
-
-          <div class="upload-filled" id="uploadFilled" hidden>
-            <img id="photoThumb" alt="" width="48" height="48">
-            <span class="upload-text">
-              <strong>Photo added</strong>
-              <small id="photoFileName"></small>
-            </span>
-            <button type="button" class="btn-ghost" id="changePhotoButton">Change</button>
-          </div>
-
-          <p class="hint" id="positionHint" hidden>
-            Drag the photo on the poster to adjust it.
-            <button type="button" class="link-button" id="recenterButton">Re-center</button>
-          </p>
-        </div>
-
-        <div class="field">
-          <label class="field-label" for="nameInput"><span class="step">2</span> Your name</label>
-          <input type="text" id="nameInput" class="text-input" placeholder="Enter your name" maxlength="40" autocomplete="name" autocapitalize="words" spellcheck="false" enterkeyhint="done" aria-describedby="formMessage">
-        </div>
-
-        <p class="message" id="formMessage" role="status" aria-live="polite"></p>
-
-        <div class="actions">
-          <button type="submit" class="btn-primary" id="downloadButton">Download my poster</button>
-          <button type="button" class="btn-secondary" id="resetButton">Reset</button>
-        </div>
-
-        <p class="privacy">Your photo stays on your device. Nothing is uploaded.</p>
-      </form>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      © 2026 AWS Student Builder Group NUST · <a href="../">Back to main site</a>
-    </div>
-  </footer>
+  <p>This page has moved. <a href="../scd-certificate/">Generate your certificate</a>.</p>
 </body>
 </html>
